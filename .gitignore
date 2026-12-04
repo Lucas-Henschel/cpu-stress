@@ -1,0 +1,11 @@
+.superpowers
+.worktrees
+/build
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+.vs/
+out/
+build/
